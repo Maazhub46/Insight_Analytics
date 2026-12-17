@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/Maazhub46.github.iox/favicon.png">
+<link rel="shortcut icon" type="image/png" href="/Maazhub46.github.iox/favicon.png">
+<title>Insight Analytics | Power BI Dashboards, Excel Automation &amp; Business Reporting</title>
+<meta name="description" content="Insight Analytics builds Power BI and Excel dashboards, automates reporting and cleans business data for small businesses, startups and agencies in Pakistan and worldwide.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Insight Analytics">
+<meta property="og:title" content="Insight Analytics | Excel &amp; Power BI Solutions">
+<meta property="og:description" content="Custom Power BI and Excel dashboards, reporting automation and data cleaning for businesses worldwide.">
+<style>
+:root{--bg:#0b1220;--alt:#0e1828;--panel:#111c2e;--panel2:#14243a;--ink:#edf4fb;--muted:#a9b8ca;--teal:#36d6c5;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.wrap{width:min(1160px,calc(100% - 32px));margin:auto}
+section,header.hero{scroll-margin-top:72px}
+section{padding:80px 0}
+.alt{background:var(--alt)}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding:10px 0}
+.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--teal)}
+.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:var(--teal)}
+.hero{padding:96px 0 80px;background:radial-gradient(ellipse at 80% 10%,rgba(54,214,197,.17),transparent 42%),linear-gradient(145deg,#0b1220,#101d30)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.eyebrow{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.07;letter-spacing:-1.8px;margin:18px 0}h1 span{color:var(--teal)}
+.lead{max-width:650px;color:var(--muted);font-size:18px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:15px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--teal)}
+.primary{background:var(--teal);color:#06201f;border-color:var(--teal)}
+.hero-card{background:rgba(17,28,46,.85);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.hero-card h2{font-size:17px;margin:0 0 18px}
+.bars{display:flex;align-items:end;gap:12px;height:130px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(var(--teal),#1d6f80)}
+.checks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px;font-size:14px;color:#c8d5e4}
+.checks li:before{content:"✓";color:var(--teal);font-weight:800;margin-right:10px}
+.section-head{margin-bottom:34px}
+.section-head h2{font-size:clamp(27px,3.6vw,38px);line-height:1.2;letter-spacing:-.6px;margin:8px 0 10px}
+.section-head p{color:var(--muted);max-width:700px;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .2s}
+.card:hover{border-color:rgba(54,214,197,.4)}
+.card h3{margin:8px 0 8px;font-size:18px;line-height:1.35}
+.card p{color:var(--muted);font-size:14.5px;margin:0}
+.num,.tag{color:var(--teal);font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.card.featured{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:32px;background:linear-gradient(135deg,#10283b,#0d464a);border-color:rgba(54,214,197,.55)}
+.featured h3{font-size:25px}.featured p{color:#d0e0e8;font-size:16px;max-width:760px}
+.project p{margin-bottom:14px}
+.pill{display:inline-block;padding:4px 10px;margin:4px 3px 0 0;border:1px solid var(--line);border-radius:30px;color:#c8d5e4;font-size:12px}
+.project-top{height:165px;border-radius:11px;margin-bottom:18px;display:block;position:relative;overflow:hidden}
+.project-top.dashboard-preview{width:100%;padding:0;border:0;cursor:pointer;color:#fff;background:var(--panel2)}
+.project-top.dashboard-preview img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.project-top.dashboard-preview:hover img{transform:scale(1.035)}
+.project-top.dashboard-preview span{position:absolute;left:0;right:0;bottom:0;padding:7px 10px;background:rgba(4,13,26,.78);font-size:12px;font-weight:700;text-align:center}
+.steps{counter-reset:s}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:var(--panel2);border:1px solid var(--line);padding:10px 15px;border-radius:9px;font-size:14px}
+.contact{background:linear-gradient(135deg,#10283b,#103b42);border:1px solid var(--line);border-radius:22px;padding:48px 32px;text-align:center}
+.contact h2{font-size:clamp(27px,4vw,36px);line-height:1.2;margin:8px 0 12px}
+.contact p{color:#c3d4df;max-width:650px;margin:0 auto}
+.contact .actions{justify-content:center}
+.contact .address{font-size:14px;margin-top:20px}
+.address a{color:var(--teal);text-decoration:underline;overflow-wrap:anywhere}
+footer{padding:36px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot .brand{color:var(--ink);font-size:15px}
+.dashboard-gallery-modal{display:none;position:fixed;inset:0;z-index:1000;background:rgba(3,8,18,.96);padding:24px;overflow:auto}
+.dashboard-gallery-modal.open{display:block}
+.dashboard-gallery-inner{width:min(1100px,100%);margin:25px auto}
+.dashboard-gallery-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}
+.dashboard-gallery-head h2{margin:0;font-size:clamp(20px,3vw,28px);line-height:1.25}
+.dashboard-gallery-close{flex:none;border:1px solid rgba(255,255,255,.25);background:var(--panel2);color:#fff;border-radius:9px;padding:10px 15px;cursor:pointer;font-size:15px}
+.dashboard-gallery-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dashboard-gallery-images button{padding:0;border:1px solid rgba(255,255,255,.18);border-radius:12px;overflow:hidden;background:var(--panel);cursor:zoom-in}
+.dashboard-gallery-images img{width:100%;height:auto;display:block}
+.dashboard-gallery-images span{display:block;padding:9px;color:#c8d5e4;font-size:13px}
+.dashboard-image-lightbox{display:none;position:fixed;inset:0;z-index:1010;background:rgba(0,0,0,.97);align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.dashboard-image-lightbox.open{display:flex}
+.dashboard-image-lightbox img{max-width:96%;max-height:92%;object-fit:contain}
+.faq-list{display:grid;gap:12px;max-width:880px}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:14px;transition:border-color .2s}
+.faq-item:hover,.faq-item.open{border-color:rgba(54,214,197,.45)}
+.faq-item h3{margin:0;font-size:16.5px;line-height:1.4}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 22px;background:none;border:0;border-radius:14px;color:var(--ink);font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.faq-q:after{content:"+";flex:none;color:var(--teal);font-size:25px;font-weight:400;line-height:1;transition:transform .3s}
+.faq-item.open .faq-q:after{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s ease,visibility .3s}
+.faq-item.open .faq-a{grid-template-rows:1fr;visibility:visible}
+.faq-a>div{overflow:hidden;min-height:0}
+.faq-a p{margin:0;padding:0 22px 20px;color:var(--muted);font-size:15px}
+.inquiry{max-width:880px;background:linear-gradient(145deg,var(--panel),#10283b);border:1px solid rgba(54,214,197,.35);border-radius:22px;padding:32px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.field{display:grid;gap:7px;align-content:start}
+.field.full{grid-column:1/-1}
+.field label{font-size:14px;font-weight:700}
+.field label b{color:var(--teal)}
+.field input,.field select,.field textarea{width:100%;min-width:0;background:var(--bg);color:var(--ink);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:12px 14px;font:inherit;font-size:16px;color-scheme:dark;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:150px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px rgba(54,214,197,.18)}
+.field [aria-invalid=true]{border-color:#ff8f8f}
+.field .err{color:#ff9d9d;font-size:12.5px}
+.field .err:empty{display:none}
+.field .hint,.form-note{color:var(--muted);font-size:12.5px}
+.form-note{margin:12px 0 0}
+.inquiry .btn{margin-top:24px;cursor:pointer;font-family:inherit}
+.form-status{margin-top:20px;padding:18px 20px;border:1px solid rgba(54,214,197,.5);border-radius:12px;background:rgba(54,214,197,.08);font-size:14.5px}
+.form-status[hidden]{display:none}
+.form-status strong{display:block;margin-bottom:5px}
+.form-status a{color:var(--teal);text-decoration:underline}
+@media(max-width:980px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr}}
+@media(max-width:650px){section{padding:58px 0}.hero{padding:64px 0 58px}.grid3,.dashboard-gallery-images,.card.featured{grid-template-columns:1fr}.card.featured{padding:24px}.links{width:100%;flex-wrap:wrap;justify-content:center;gap:2px 18px;font-size:12px}.actions .btn,.featured .btn{width:100%}.contact{padding:32px 20px}.form-grid{grid-template-columns:1fr}.inquiry{padding:22px 18px}.inquiry .btn{width:100%}.faq-q{padding:16px}.faq-a p{padding:0 16px 17px}.dashboard-gallery-modal{padding:14px}section,header.hero{scroll-margin-top:124px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap nav">
+  <a class="brand" href="#home">INSIGHT <span>ANALYTICS</span></a>
+  <div class="links"><a href="#solutions">Solutions</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Excel · Power BI · Data Analytics · Reporting Automation</div>
+    <h1>Turn scattered data into <span>clear business decisions.</span></h1>
+    <p class="lead">Insight Analytics builds Power BI dashboards, Excel reports and automated reporting workflows for small businesses, startups and agencies. Based around your KPIs, delivered remotely for clients in Pakistan and worldwide.</p>
+    <div class="actions">
+      <a class="btn primary" data-gmail href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=insightanalytics.works%40gmail.com" target="_blank" rel="noopener noreferrer">Discuss Your Project →</a>
+      <a class="btn" href="#projects">View Dashboard Samples</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <h2>What we deliver</h2>
+    <div class="bars" aria-hidden="true"><i style="height:38%"></i><i style="height:62%"></i><i style="height:49%"></i><i style="height:84%"></i><i style="height:70%"></i><i style="height:100%"></i></div>
+    <ul class="checks"><li>Interactive Power BI dashboards</li><li>Excel dashboards and automation</li><li>Clean, validated data</li><li>Management-ready KPI reports</li></ul>
+  </aside>
+</div></header>
+
+<main>
+<section id="solutions" class="alt"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">01 / Problems we solve</div><h2>Spend less time building reports and more time using them</h2><p>If any of these sound familiar, we can help.</p></div>
+  <div class="grid3">
+    <div class="card"><h3>“Our reports take hours every week.”</h3><p>We replace repetitive copy-paste work with Power Query, formulas and macro-based workflows.</p></div>
+    <div class="card"><h3>“We don’t trust our numbers.”</h3><p>We clean, reconcile and validate your data so reports are built on consistent information.</p></div>
+    <div class="card"><h3>“We can’t see how we’re performing.”</h3><p>We bring your key metrics into one dashboard, so trends and performance gaps are easier to spot.</p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">02 / Services</div><h2>Excel, Power BI and reporting services</h2><p>Choose a single deliverable or an end-to-end reporting solution.</p></div>
+  <div class="grid3">
+    <article class="card"><div class="num">01</div><h3>Power BI Dashboard Development</h3><p>Interactive dashboards with data models, DAX measures and filters for sales, operations, finance or outreach.</p></article>
+    <article class="card"><div class="num">02</div><h3>Excel Dashboard Development</h3><p>Clear, interactive dashboards inside Excel, using charts, PivotTables and slicers your team already understands.</p></article>
+    <article class="card"><div class="num">03</div><h3>Excel Reporting and Automation</h3><p>Structured recurring reports with formulas, templates and VBA or macros that reduce manual work.</p></article>
+    <article class="card"><div class="num">04</div><h3>Data Cleaning and Validation</h3><p>Fix duplicates, inconsistent formats and mismatched records, and add checks that help catch errors early.</p></article>
+    <article class="card"><div class="num">05</div><h3>KPI and Business Performance Reporting</h3><p>Define and track the metrics that matter to your business, with trends and comparisons in one place.</p></article>
+    <article class="card"><div class="num">06</div><h3>Power Query and Data Transformation</h3><p>Combine files and sources into repeatable, refreshable workflows that shape raw data for reporting.</p></article>
+    <article class="card"><div class="num">07</div><h3>Existing Dashboard Improvement</h3><p>Already have a dashboard? We review and improve its logic, layout, usability and performance.</p></article>
+    <article class="card"><div class="num">08</div><h3>Management Reporting</h3><p>Concise summaries that turn operational detail into something owners and managers can act on.</p></article>
+    <article class="card featured">
+      <div><div class="num">09 · Built around your vision</div><h3>Custom Dashboard Development</h3><p>Have a specific dashboard idea, recommendation or reference design? We can turn your vision into a customized Excel or Power BI dashboard based on your preferred KPIs, layout, business requirements and reporting goals.</p></div>
+      <a class="btn primary" href="#contact">Share Your Idea</a>
+    </article>
+  </div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">03 / Dashboard portfolio</div><h2>Dashboard work samples</h2><p>Explore sample dashboards that demonstrate reporting, performance monitoring and operational insights.</p></div>
+  <div class="grid3">
+    <article class="card project"><button class="project-top dashboard-preview" type="button" data-gallery="acq" aria-label="Open Acquisition Outreach dashboard screenshots"><img src="assets/dashboards/acq-outreach-1.png" alt="Power BI acquisition outreach performance dashboard preview"><span>Click to view screenshots</span></button><span class="tag">Power BI Report · Dashboard Sample</span><h3>Acquisition Outreach Performance</h3><p>A report focused on outbound acquisition-call activity and call-duration monitoring.</p><span class="pill">Total Calls</span><span class="pill">Connected Calls</span><span class="pill">Avg. Duration</span><span class="pill">Duration Buckets</span><span class="pill">Lead Context</span></article>
+    <article class="card project"><button class="project-top dashboard-preview" type="button" data-gallery="cold" aria-label="Open Cold Calling dashboard screenshots"><img src="assets/dashboards/cold-calling-1.png" alt="Power BI cold calling and agent performance dashboard preview" loading="lazy"><span>Click to view screenshots</span></button><span class="tag">Power BI Report · Business Intelligence</span><h3>Cold Calling &amp; Agent Performance</h3><p>A report for reviewing calling activity, agent performance, lead outcomes and cost-related indicators.</p><span class="pill">Success Rate</span><span class="pill">Calls / Lead</span><span class="pill">Talk Time</span><span class="pill">Agent Cost</span><span class="pill">Cost per Lead</span></article>
+    <article class="card project"><button class="project-top dashboard-preview" type="button" data-gallery="qes" aria-label="Open QE dashboard screenshots"><img src="assets/dashboards/qes-dashboard-1.png" alt="Power BI QE auditor performance dashboard preview" loading="lazy"><span>Click to view screenshots</span></button><span class="tag">Power BI Report · Data Analytics</span><h3>QE's Dashboard</h3><p>A Power BI dashboard for tracking auditors' daily activities, individual performance, workload, and audit findings.</p><span class="pill">Total Tasks</span><span class="pill">Total Findings</span><span class="pill">Finding %</span><span class="pill">Auditor-wise Analysis</span><span class="pill">Audit Type Analysis</span></article>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">04 / How it works</div><h2>From your data to a working dashboard</h2></div>
+  <div class="grid3">
+    <div class="card"><div class="num">Step 01</div><h3>Share your requirements</h3><p>Tell us what you want to track, what data you have and any layout or reference design you like.</p></div>
+    <div class="card"><div class="num">Step 02</div><h3>Agree the scope and build</h3><p>We confirm the KPIs, deliverables and timeline with you, then prepare the data and build the report.</p></div>
+    <div class="card"><div class="num">Step 03</div><h3>Review and handover</h3><p>You review the work, we make the agreed refinements and hand over a report ready for daily use.</p></div>
+  </div>
+</div></section>
+
+<section id="tools" class="alt"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">05 / Tools</div><h2>Tools we work with</h2></div>
+  <div class="skills"><span class="skill">Microsoft Excel</span><span class="skill">Power BI</span><span class="skill">DAX</span><span class="skill">Power Query</span><span class="skill">VBA &amp; Macros</span><span class="skill">Google Sheets</span><span class="skill">SharePoint</span><span class="skill">Looker Studio</span><span class="skill">Data Validation</span><span class="skill">KPI Reporting</span><span class="skill">Automation</span></div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">06 / FAQ</div><h2>Frequently Asked Questions</h2><p>Everything you need to know before starting your Excel or Power BI project with Insight Analytics.</p></div>
+  <div class="faq-list">
+    <div class="faq-item"><h3><button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">Can you work with my existing Excel file?</button></h3><div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Yes. We can review your existing Excel workbook, organize and clean your data, improve formulas, create reports and build automated dashboards based on your requirements.</p></div></div></div>
+    <div class="faq-item"><h3><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">Can you build a dashboard from my own design or recommendation?</button></h3><div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>Absolutely. You can share your dashboard idea, reference screenshot, sample layout or specific recommendations. We can develop a customized Excel or Power BI dashboard based on your preferred design, KPIs and business requirements.</p></div></div></div>
+    <div class="faq-item"><h3><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">Can you automate monthly reports?</button></h3><div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>Yes. We can help automate recurring reporting processes using Excel formulas, Power Query, VBA and other suitable tools to reduce repetitive manual work and improve reporting efficiency.</p></div></div></div>
+    <div class="faq-item"><h3><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">Do you work with international clients?</button></h3><div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Yes. Insight Analytics is available for remote projects and can work with clients in Pakistan and internationally. Project requirements and communication can be discussed online.</p></div></div></div>
+    <div class="faq-item"><h3><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">Can you improve an existing Power BI report?</button></h3><div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>Yes. We can review existing Power BI reports and help improve dashboard layouts, DAX calculations, data models, performance and overall reporting usability, depending on the project requirements.</p></div></div></div>
+  </div>
+</div></section>
+
+<section id="start-project"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">07 / Project inquiry</div><h2>Let's Start Your Project</h2><p>Have an Excel reporting challenge, a Power BI dashboard idea or a business reporting requirement? Tell us about your project and let's discuss the right solution.</p></div>
+  <form class="inquiry" id="inquiry-form" novalidate>
+    <div class="form-grid">
+      <div class="field"><label for="f-name">Your Name <b>*</b></label><input id="f-name" type="text" required maxlength="100" autocomplete="name" data-error="Please enter your name."><span class="err" aria-live="polite"></span></div>
+      <div class="field"><label for="f-email">Business Email <b>*</b></label><input id="f-email" type="email" required maxlength="150" autocomplete="email" data-error="Please enter a valid email address."><span class="err" aria-live="polite"></span></div>
+      <div class="field full"><label for="f-type">Project Type <b>*</b></label><select id="f-type" required data-error="Please select a project type."><option value="">Select a project type</option><option>Power BI Dashboard Development</option><option>Excel Dashboard Development</option><option>Excel Reporting &amp; Automation</option><option>Data Cleaning &amp; Validation</option><option>KPI &amp; Performance Reporting</option><option>Power Query / Data Transformation</option><option>Existing Dashboard Improvement</option><option>Custom Dashboard Based on My Recommendation</option><option>Other</option></select><span class="err" aria-live="polite"></span></div>
+      <div class="field full"><label for="f-desc">Project Description <b>*</b></label><textarea id="f-desc" required maxlength="1500" placeholder="Describe your project, the type of data you have, the KPIs you want to track, or the dashboard you would like us to build..." data-error="Please describe your project."></textarea><span class="err" aria-live="polite"></span></div>
+      <div class="field full"><label for="f-ref">Reference File or Dashboard Idea (optional)</label><input id="f-ref" type="text" maxlength="500" placeholder="Paste a link, or describe the file or screenshot you plan to share"><span class="hint">This form doesn't upload files. You can attach them in Gmail before sending, or share them by replying to the inquiry email.</span></div>
+    </div>
+    <button class="btn primary" type="submit">Prepare Email in Gmail →</button>
+    <p class="form-note">This opens a draft in Gmail. Nothing is sent until you review it and click Send.</p>
+    <div class="form-status" id="form-status" role="status" hidden>
+      <strong>Your inquiry is ready to review. It has not been sent yet.</strong>
+      Check the draft in the new Gmail tab and click <b>Send</b> there.
+      If Gmail didn't open, <a id="gmail-retry" target="_blank" rel="noopener noreferrer" href="#contact">open Gmail again</a> or <a id="mailto-fallback" href="#contact">use your email app</a>.
+    </div>
+  </form>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap"><div class="contact">
+  <div class="eyebrow">08 / Let’s work together</div>
+  <h2>Have a reporting problem or a dashboard in mind?</h2>
+  <p>Tell us what you need, which tools you use and what a good result looks like. We’ll discuss a solution that fits your business.</p>
+  <div class="actions"><a class="btn primary" data-gmail href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=insightanalytics.works%40gmail.com" target="_blank" rel="noopener noreferrer">Email Insight Analytics</a></div>
+  <p class="address">Prefer another email app? Write to <a href="mailto:insightanalytics.works@gmail.com">insightanalytics.works@gmail.com</a></p>
+</div></div></section>
+
+<div class="dashboard-gallery-modal" id="dashboard-gallery-acq" role="dialog" aria-modal="true" aria-label="Acquisition Outreach Performance screenshots" aria-hidden="true">
+  <div class="dashboard-gallery-inner">
+    <div class="dashboard-gallery-head"><h2>Acquisition Outreach Performance</h2><button class="dashboard-gallery-close" type="button" data-close-gallery>Close ✕</button></div>
+    <div class="dashboard-gallery-images">
+      <button type="button" data-full-image="assets/dashboards/acq-outreach-1.png"><img src="assets/dashboards/acq-outreach-1.png" alt="ACQ Outreach Report — full dashboard" loading="lazy"><span>Dashboard overview · Click to enlarge</span></button>
+      <button type="button" data-full-image="assets/dashboards/acq-outreach-2.png"><img src="assets/dashboards/acq-outreach-2.png" alt="ACQ Outreach Report — filtered view" loading="lazy"><span>Filtered lead-source view · Click to enlarge</span></button>
+    </div>
+  </div>
+</div>
+<div class="dashboard-gallery-modal" id="dashboard-gallery-cold" role="dialog" aria-modal="true" aria-label="Cold Calling and Agent Performance screenshots" aria-hidden="true">
+  <div class="dashboard-gallery-inner">
+    <div class="dashboard-gallery-head"><h2>Cold Calling &amp; Agent Performance</h2><button class="dashboard-gallery-close" type="button" data-close-gallery>Close ✕</button></div>
+    <div class="dashboard-gallery-images">
+      <button type="button" data-full-image="assets/dashboards/cold-calling-1.png"><img src="assets/dashboards/cold-calling-1.png" alt="Cold Calling Agent Dashboard — overview" loading="lazy"><span>Dashboard overview · Click to enlarge</span></button>
+      <button type="button" data-full-image="assets/dashboards/cold-calling-2.png"><img src="assets/dashboards/cold-calling-2.png" alt="Cold Calling Agent Dashboard — filtered view" loading="lazy"><span>Filtered weekly view · Click to enlarge</span></button>
+    </div>
+  </div>
+</div>
+<div class="dashboard-gallery-modal" id="dashboard-gallery-qes" role="dialog" aria-modal="true" aria-label="QE's Dashboard screenshots" aria-hidden="true">
+  <div class="dashboard-gallery-inner">
+    <div class="dashboard-gallery-head"><h2>QE's Dashboard</h2><button class="dashboard-gallery-close" type="button" data-close-gallery>Close ✕</button></div>
+    <div class="dashboard-gallery-images">
+      <button type="button" data-full-image="assets/dashboards/qes-dashboard-1.png"><img src="assets/dashboards/qes-dashboard-1.png" alt="QE's Dashboard — overview" loading="lazy"><span>Dashboard overview · Click to enlarge</span></button>
+      <button type="button" data-full-image="assets/dashboards/qes-dashboard-2.png"><img src="assets/dashboards/qes-dashboard-2.png" alt="QE's Dashboard — detail view" loading="lazy"><span>Auditor and audit-type detail · Click to enlarge</span></button>
+    </div>
+  </div>
+</div>
+<div class="dashboard-image-lightbox" id="dashboard-image-lightbox" aria-label="Full-size dashboard image preview"><img id="dashboard-image-full" alt="Full-size dashboard screenshot"></div>
+</main>
+
+<footer><div class="wrap foot">
+  <span class="brand">INSIGHT <span>ANALYTICS</span></span>
+  <span>Excel · Power BI · Data Analytics · Reporting Automation</span>
+  <span>© <span id="year"></span> Insight Analytics. All rights reserved.</span>
+</div></footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.querySelectorAll('[data-gallery]').forEach(function(button){
+  button.addEventListener('click',function(){
+    var modal=document.getElementById('dashboard-gallery-'+button.getAttribute('data-gallery'));
+    if(modal){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+  });
+});
+function closeDashboardGallery(modal){
+  modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';
+}
+document.querySelectorAll('[data-close-gallery]').forEach(function(button){
+  button.addEventListener('click',function(){closeDashboardGallery(button.closest('.dashboard-gallery-modal'));});
+});
+document.querySelectorAll('.dashboard-gallery-modal').forEach(function(modal){
+  modal.addEventListener('click',function(event){if(event.target===modal)closeDashboardGallery(modal);});
+});
+var fullPreview=document.getElementById('dashboard-image-lightbox');
+var fullPreviewImage=document.getElementById('dashboard-image-full');
+function closeFullPreview(){fullPreview.classList.remove('open');fullPreviewImage.removeAttribute('src');}
+document.querySelectorAll('[data-full-image]').forEach(function(button){
+  button.addEventListener('click',function(){
+    fullPreviewImage.src=button.getAttribute('data-full-image');
+    fullPreviewImage.alt=button.querySelector('img').alt;
+    fullPreview.classList.add('open');
+  });
+});
+fullPreview.addEventListener('click',closeFullPreview);
+document.addEventListener('keydown',function(event){
+  if(event.key!=='Escape')return;
+  if(fullPreview.classList.contains('open')){closeFullPreview();return;}
+  document.querySelectorAll('.dashboard-gallery-modal.open').forEach(closeDashboardGallery);
+});
+
+document.querySelectorAll('.faq-q').forEach(function(button){
+  button.addEventListener('click',function(){
+    var open=button.closest('.faq-item').classList.toggle('open');
+    button.setAttribute('aria-expanded',String(open));
+  });
+});
+
+(function(){
+  var form=document.getElementById('inquiry-form'),status=document.getElementById('form-status');
+  var fields=form.querySelectorAll('[required]');
+  function check(el){
+    var ok=el.value.trim()!==''&&(el.type!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
+    el.setAttribute('aria-invalid',String(!ok));
+    el.parentNode.querySelector('.err').textContent=ok?'':el.dataset.error;
+    return ok;
+  }
+  function value(id){return document.getElementById(id).value.trim();}
+  function enc(s){return encodeURIComponent(s.toWellFormed?s.toWellFormed():s);}
+  form.addEventListener('input',function(e){
+    status.hidden=true;
+    if(e.target.getAttribute('aria-invalid')==='true')check(e.target);
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Array.prototype.filter.call(fields,function(el){return !check(el);});
+    if(bad.length){status.hidden=true;bad[0].focus();return;}
+    var subject='New Project Inquiry — Insight Analytics';
+    var body=['Hello Insight Analytics,','','I would like to discuss a project.','',
+      'Client Name: '+value('f-name'),
+      'Client Email: '+value('f-email'),
+      'Project Type: '+value('f-type'),'',
+      'Project Description:',value('f-desc'),'',
+      'Reference URL or Dashboard Idea:',value('f-ref')||'Not provided','',
+      'Best regards,',value('f-name')].join('\n').replace(/\r?\n/g,'\r\n');
+    var query='subject='+enc(subject)+'&body='+enc(body);
+    var gmail='https://mail.google.com/mail/?view=cm&fs=1&to=insightanalytics.works%40gmail.com&'+query;
+    document.getElementById('gmail-retry').href=gmail;
+    document.getElementById('mailto-fallback').href='mailto:insightanalytics.works@gmail.com?'+query;
+    status.hidden=false;
+    var tab=window.open(gmail,'_blank');
+    if(tab)tab.opener=null;
+  });
+})();
+</script>
+</body>
+</html>
